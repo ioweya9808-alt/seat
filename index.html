@@ -67,11 +67,11 @@ if(window.visualViewport){window.visualViewport.addEventListener("resize",fitSta
 
 const LS_KEY="seatGridData-v2";
 const defaultData=[
- ["", "24徐譽澄", "10楊依穎", "16古紹伯", "25高詩翔", "30黃翊", "05周欣喬"],
-  ["29黃智鴻", "11趙若晴", "31劉宸宇", "17吳以攸", "03李宜宸", "09曾心澤", "14簡鈺諠"],
-  ["08張祐綺", "22柯宥廷", "12謝采縈", "06洪語宸", "01王予彤", "33蘇昱瑋", "21林哲旭"],
-  ["32魏以恩", "04沈鈺叡", "13簡品嫻", "02王玟錦", "20林思翰", "26陳廷碩", "19李祖瑒"],
-  ["18李宥恩", "07胡芯瑜", "15王若蘅", "27陳宥嘉", "28黃恩加", "23洪子恩", ""]
+  ["", "19李祖瑒", "31劉宸宇", "16古紹伯", "28黃恩加", "18李宥恩", "05周欣喬"],
+  ["03李宜宸", "14簡鈺諠", "15王若蘅", "29黃智鴻", "20林思翰", "26陳廷碩", "01王予彤"],
+  ["12謝采縈", "04沈鈺叡", "13簡品嫻", "08張祐綺", "27陳宥嘉", "11趙若晴", "07胡芯瑜"],
+  ["09曾心澤", "33蘇昱瑋", "06洪語宸", "02王玟錦", "32魏以恩", "10楊依穎", "23洪子恩"],
+  ["30黃翊", "22柯宥廷", "17吳以攸", "24徐譽澄", "21林哲旭", "25高詰翔", ""]
 ];
 function parseSeats(data){return data.map(row=>row.map(item=>{const s=String(item||"").trim();if(!s)return null;const m=s.match(/^(\d+)(.+)$/);return m?{no:m[1],name:m[2].trim()}:{no:"",name:s}}))}
 function validGrid(data){return Array.isArray(data)&&data.length===5&&data.every(r=>Array.isArray(r)&&r.length===7)}
