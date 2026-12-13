@@ -73,7 +73,6 @@ const defaultData=[
   ["08張祐綺", "24徐譽澄", "12謝采縈", "01王予彤", "06洪語宸", "04沈鈺叡", "02王玟錦"],
   ["31劉宸宇", "33蘇昱瑋", "20林思翰", "17吳以攸", "21林哲旭", "19李祖瑒", ""]
 ];
-];
 function parseSeats(data){return data.map(row=>row.map(item=>{const s=String(item||"").trim();if(!s)return null;const m=s.match(/^(\d+)(.+)$/);return m?{no:m[1],name:m[2].trim()}:{no:"",name:s}}))}
 function validGrid(data){return Array.isArray(data)&&data.length===5&&data.every(r=>Array.isArray(r)&&r.length===7)}
 function loadSeats(){try{const data=JSON.parse(localStorage.getItem(LS_KEY));if(validGrid(data))return data}catch(e){}return parseSeats(defaultData)}
